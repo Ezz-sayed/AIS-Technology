@@ -1,0 +1,482 @@
+  <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIS</title>
+    <!-- normlaize -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- css-file -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- wep-fonts -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- google-font -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&family=Open+Sans:wght@400;700&family=Work+Sans:ital,wght@0,200;0,300;0,400;0,600;1,800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- My-FrameWork -->
+    <link rel="stylesheet" href="css/framework.css" />
+    <!-- google-font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- <header></header> -->
+    <header class="header">
+      <div class="container">
+        <a href="#" class="logo"
+          ><img
+            style="height: 60px; width: auto; vertical-align: middle"
+            src="ais pic/Untitled design.png"
+            alt=""
+        /></a>
+        <div class="overlay"></div>
+        <nav class="navBar">
+          <a
+            href="#home"
+            onclick="uncheckCheckbox('burger')"
+            class="active-home"
+            >Home</a
+          >
+          <a href="#about" onclick="uncheckCheckbox('burger')" class=""
+            >Vision </a
+          >
+          <a href="#service" onclick="uncheckCheckbox('burger')" class=""
+            >Services</a
+          >
+          <a href="#portfolio" onclick="uncheckCheckbox('burger')" class=""
+            >Misson</a
+          >
+          <a href="#contact" onclick="uncheckCheckbox('burger')" id="Exlude"
+            >Contact</a
+          >
+        </nav>
+        <!-- <label class="burger" for="burger">
+          <input type="checkbox" id="burger" />
+          <span></span>
+          <span></span>
+          <span></span>
+        </label> -->
+        <label for="burger" class="burger">
+          <input id="burger" type="checkbox" />
+          <span class="top"></span>
+          <span class="mid"></span>
+          <span class="bot"></span>
+        </label>
+      </div>
+    </header>
+    <div class="preloader">
+      <div class="container-pre">
+        <div class="top">
+          <div class="square">
+            <div class="square">
+              <div class="square">
+                <div class="square">
+                  <div class="square"><div class="square"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bottom">
+          <div class="square">
+            <div class="square">
+              <div class="square">
+                <div class="square">
+                  <div class="square"><div class="square"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="left">
+          <div class="square">
+            <div class="square">
+              <div class="square">
+                <div class="square">
+                  <div class="square"><div class="square"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="square">
+            <div class="square">
+              <div class="square">
+                <div class="square">
+                  <div class="square"><div class="square"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      // في ملف السكريبت
+      window.addEventListener("load", function () {
+        // عرض شاشة التحميل لمدة 3 ثوانٍ قبل إخفائها
+        var preloader = document.querySelector(".preloader");
+        preloader.style.opacity = "0";
+        if (preloader.style.opacity === "0") {
+          setTimeout(function () {
+            preloader.style.display = "none";
+          }, 1000);
+        }
+      });
+    </script>
+    <!-- </header> -->
+    <section class="home txt-c-mobile" id="home">
+      <div class="container"  style="    height: 100vh;"> 
+        <div class="home-content">
+          <h3>AIS Technology</h3>
+          <h1 style="font-size: 30px" class="m-0">
+            delivers professional IT services for businesses
+          </h1>
+          <h3 style="font-size: 28px">
+            including <br /><span class="typed-Jss"></span>
+          </h3>
+          <p>
+            We provide reliable, secure, and innovative solutions to empower
+            your business.
+            <br />
+          </p>
+          <div class="social-media">
+            <a target="_blank" href="https://www.facebook.com/profile.php?id=61585623555494"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              target="_blank"
+              href="https://wa.me/+201036106019?text=Can%20WE%20Talk%20About%20Work!"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <!-- <a target="_blank" href="#"><i class="fa-brands fa-instagram"></i></a> -->
+            <a
+              target="_blank"
+              href="https://www.linkedin.com/in/ais-technology-62b7483a2/"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a
+              target="_blank"
+              href="https://www.instagram.com/ais33_527/"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+          <a href="#services" class="btn-cv">Our Services</a>
+        </div>
+        <div  class="home-img">
+          <img
+            src="ais pic/Untitled design.png"
+            alt=""
+            srcset=""
+          />
+          <!-- <img src="images/Untitled design2.png" alt="" srcset="" /> -->
+        </div>
+      </div>
+      <ul class="circles">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+      </ul>
+      <div class="spikes2"></div>
+    </section>
+
+    <!-- end-header -->
+    <!-- start-about -->
+    <section style="    text-align: center;" class="about mb-25" id="about">
+      <div class="container">
+        <!-- <div class="img-content" data-aos="flip-left">
+          <img src="images/Untitled design2.png" alt="" />
+        </div> -->
+        <div class="about-content">
+          <h2 style="font-size: 69px">Our <span>Vision </span></h2>
+          <p class="mb-20">
+            To be the leading IT services provider, empowering businesses with
+            secure, innovative, and reliable technology solutions.
+          </p>
+          <div data-aos="fade-up" data-aos-duration="3000">
+            <a class="btn-cv" href="about.html" class="btn-cv">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="spikes pt-15"></div>
+    </section>
+    <!-- end-about -->
+    <!-- start-Service -->
+    <section class="services" id="service">
+      <h2 class="main-heading mb-25" id="services">
+        Our<span> Services</span>
+      </h2>
+      <div class="container mt-30">
+        <div class="services-box" data-aos="flip-left" data-aos-duration="1500">
+         
+          <i class="fa-solid fa-globe  mb-20"></i>
+          <h3 class="mb-20">IT Consulting</h3>
+          <p class="mb-20">
+            Providing professional guidance to optimize your IT infrastructure
+            and enhance business performance.
+          </p>
+
+          <a href="Web Development.html" class="btn-cv">Read More</a>
+        </div>
+        <div
+          class="services-box"
+          data-aos="flip-right"
+          data-aos-duration="1800"
+        >
+          <!-- <i class="fa-solid fa-paintbrush mb-20"></i> -->
+          <i class="fa-solid fa-cloud mb-20"></i>
+          <h3 class="mb-20">Cloud Solutions</h3>
+          <p class="mb-20">
+            Scalable and secure cloud services for data storage and application
+            deployment with maximum efficiency.
+          </p>
+
+          <a href="dataEntry.html" class="btn-cv">Read More</a>
+        </div>
+        <div class="services-box three">
+          <!-- <i class="fa-solid fa-palette mb-20"></i> -->
+          <i class="fa-solid fa-database mb-20"></i>
+          <h3 class="mb-20">Data Backup & Recovery</h3>
+          <p class="mb-20">
+            Reliable solutions to protect your data and ensure business
+            continuity with easy recovery.
+          </p>
+
+          <a href="web-design.html" class="btn-cv">Read More</a>
+        </div>
+        <div class="services-box three">
+          <!-- <i class="fa-solid fa-palette mb-20"></i> -->
+          <!-- <i class="fa-regular fa-shield"></i> -->
+           <i class="fa-solid fa-shield mb-20"></i>
+          <h3 class="mb-20">Cybersecurity</h3>
+          <p class="mb-20">
+            Comprehensive protection for networks, systems, and data against
+            cyber threats and attacks.
+          </p>
+
+          <a href="web-design.html" class="btn-cv">Read More</a>
+        </div>
+        <div class="services-box three">
+          <!-- <i class="fa-solid fa-palette mb-20"></i> -->
+          <i class="fa-solid fa-server mb-20"></i>
+          
+          <h3 class="mb-20">Infrastructure Solutions</h3>
+          <p class="mb-20">
+            Designing, deploying, and maintaining IT infrastructure including
+            servers, networks, and hardware.
+          </p>
+
+          <a href="web-design.html" class="btn-cv">Read More</a>
+        </div>
+        <div class="services-box three">
+          <!-- <i class="fa-solid fa-palette mb-20"></i> -->
+          <i class="fa-solid fa-network-wired  mb-20"></i>
+          <h3 class="mb-20">Network Solutions</h3>
+          <p class="mb-20">
+            Planning and implementing LAN and WAN networks with performance
+            optimization and security.
+          </p>
+
+          <a href="web-design.html" class="btn-cv">Read More</a>
+        </div>
+      </div>
+      <div class="spikes2" style="margin-top: 35px"></div>
+    </section>
+    <!-- EsectionService -->
+    <!-- Start-Portofolio -->
+    <section class="portfolio mb-25 lineHight" id="portfolio">
+      <h2 class="main-heading mb-25">Our<span> Misson</span></h2>
+      <div class="container">
+        <div class="portfolio-box one">
+          <img src="ais pic/int.png" alt="" />
+          <div class="portfolio-content">
+            <h4>Integrity</h4>
+            <p class="m-0" style="margin: 0 !important">
+              We operate with honesty and transparency in all our services.
+            </p>
+            <!-- <a href="data-projrct.html"> <i class="fa-regular fa-eye"> </i></a> -->
+          </div>
+        </div>
+        <div class="portfolio-box two">
+          <img src="ais pic/ivvv.png" alt="" />
+          <div class="portfolio-content">
+            <h4>Innovation</h4>
+            <p>Continuously adopting new technologies to provide cutting-edge solutions. </p>
+            <!-- <a href="#"> <i class="fa-regular fa-eye"> </i></a> -->
+          </div>
+        </div>
+        <div class="portfolio-box three">
+          <img src="ais pic/rE.png" alt="" />
+          <div class="portfolio-content">
+            <h4>Reliability</h4>
+            <p>Ensuring consistent performance and dependable support for our clients. </p>
+            <!-- <a href="https://acrylic-wood.netlify.app/"
+              ><i class="fa-regular fa-eye"></i
+            ></a> -->
+          </div>
+        </div>
+        <div class="portfolio-box four">
+          <img src="ais pic/cf.png" alt="" />
+          <div class="portfolio-content">
+            <h4>Customer Focus</h4>
+            <p>Prioritizing client needs and delivering tailored solutions.</p>
+            <!-- <a href="https://dashboard-ezz.netlify.app/">
+              <i class="fa-regular fa-eye"></i
+            ></a> -->
+          </div>
+        </div>
+        <div class="portfolio-box four">
+          <img src="ais pic/ex.png" alt="" />
+          <div class="portfolio-content">
+            <h4>Excellence</h4>
+            <p>Committing to the highest standards in every project we undertake. </p>
+            <!-- <a
+              href="https://docs.google.com/spreadsheets/d/1aPs68HmBf0MNhH0xGb_x4_mAyJ8aPRA0egEA3pSaNqw/edit?usp=sharing"
+            >
+              <i class="fa-regular fa-eye"></i
+            ></a> -->
+          </div>
+        </div>
+      </div>
+      <div class="spikes pt-20"></div>
+    </section>
+    <!-- End-Portofolio -->
+    <!-- start pricing -->
+    <!-- end pricing -->
+    <!-- Start-Form -->
+    <section class="form mb-25" id="contact">
+      <h2 class="main-heading mb-25">Why To Choose<span> US</span></h2>
+      <div class="container">
+        <p style="text-align: center;     line-height: var(--lineheight);">At AIS Technology, we combine expertise, innovative solutions, and a client-first approach 
+to ensure your IT infrastructure is secure, efficient, and scalable. We are committed to 
+delivering measurable results and building long-term partnerships with our clients</p>
+
+        <!-- <form id="my-form">
+          <div class="input-box">
+            <input id="name-input" type="text" placeholder="Full Name" />
+            <input id="email-input" type="email" placeholder="ُEmail Address" />
+          </div>
+          <div class="input-box">
+            <input
+              id="number-input"
+              type="number"
+              placeholder="Mobile Number"
+              data-aos="flip-left"
+              data-aos-duration="3000"
+            />
+            <input
+              data-aos="flip-right"
+              data-aos-duration="3000"
+              id="text-input"
+              type="text"
+              placeholder="ُEmail Subject"
+            />
+          </div>
+          <textarea
+            name=""
+            id="textarea-input"
+            cols="30"
+            rows="10"
+            placeholder="Your Message Is ?"
+          ></textarea>
+          <input
+            type="submit"
+            value="Send Message"
+            id="btnLabel"
+            class="btn-cv"
+          />
+        </form> -->
+      </div>
+    </section>
+    <div class="footer">
+      <div class="container ">
+        <div class="box212">
+          <h3>Let’s discuss how we can optimize your IT infrastructure and secure your business</h3>
+          <div class="social-media" style="display: flex;
+    align-items: center;
+    justify-content: center;">
+            <a target="_blank" href="https://www.facebook.com/profile.php?id=61585623555494"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              target="_blank"
+              href="https://wa.me/+201036106019?text=Can%20WE%20Talk%20About%20Work!"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <!-- <a target="_blank" href="#"><i class="fa-brands fa-instagram"></i></a> -->
+            <a
+              target="_blank"
+              href="https://www.linkedin.com/in/ais-technology-62b7483a2/"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- <p>
+        Website Designed By <i class="fa-solid fa-heart fa-beat"></i><br />
+        <span>Ezz SaYed</span>
+      </p>
+       -->
+    </div>
+          <div style="height: 60px ; text-align: center ;" class="mt-20 End">
+        <p>© All rights reserved to AIS Company</p> </div>
+    <div class="container">
+      <div class="popub lineHight">
+        <div class="popub-content txt-c">
+          <img src="/images/404-tick.png" class="mb-10" alt="" />
+          <h2 class="mb-20">Thank <span> You !</span></h2>
+          <p class="mb-25">Your Message Details Have Been Sent Successfully</p>
+          <button class="btn-cv" id="button-popub">Ok</button>
+        </div>
+        
+      </div>
+    </div>
+    <!-- End-Form -->
+    <!-- arrowButton -->
+    <div id="arrowButton" class="arrow-button">&#9650;</div>
+    <!-- arrowButton end -->
+    <!-- scroll -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- scroll -->
+    <!-- typed scrpoted -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- typed scrpoted -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <!-- email Send -->
+    <script src="https://smtpjs.com/v3/smtp.js"></script>
+    <!-- email Send -->
+    <script src="JS/Practice.js"></script>
+    <script src="FileSaver.js-master/src/FileSaver.js"></script>
+  </body>
+</html>
